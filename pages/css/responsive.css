@@ -1,0 +1,320 @@
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Tablet Styles */
+@media (max-width: 768px) {
+    /* Navigation */
+    .nav-toggle {
+        display: flex;
+    }
+    
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #2c3e50;
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    
+    .nav-menu.active {
+        display: flex;
+    }
+    
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav-menu a {
+        display: block;
+        width: 100%;
+    }
+    
+    /* Hero Section */
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-content p {
+        font-size: 1rem;
+        padding: 0 20px;
+    }
+    
+    /* Grid Layouts */
+    .stats-grid,
+    .features-grid,
+    .problems-grid,
+    .contact-wrapper,
+    .stats-dashboard {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    /* Solutions */
+    .solution-item {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    
+    .solution-icon {
+        margin-bottom: 15px;
+    }
+    
+    /* Metrics */
+    .metrics-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .success-metrics {
+        padding: 30px;
+    }
+    
+    .metric-number {
+        font-size: 2rem;
+    }
+    
+    /* Footer */
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 25px;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    /* Auth Box */
+    .auth-box {
+        margin: 20px;
+        padding: 30px 20px;
+    }
+    
+    /* Forms */
+    .form-options {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+    
+    /* Buttons */
+    .btn {
+        display: block;
+        margin: 10px auto;
+        text-align: center;
+        width: 100%;
+        max-width: 250px;
+    }
+    
+    .hero-buttons .btn {
+        margin: 10px auto;
+    }
+    
+    /* Tables */
+    .roads-table,
+    .stats-table {
+        font-size: 0.85rem;
+    }
+    
+    .roads-table th,
+    .roads-table td,
+    .stats-table th,
+    .stats-table td {
+        padding: 8px;
+    }
+    
+    /* Contact Page */
+    .contact-wrapper {
+        gap: 30px;
+    }
+    
+    .offices-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+    }
+    
+    /* Filter Section */
+    .filter-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    /* Page Content */
+    .page-content {
+        padding: 40px 0;
+    }
+    
+    .page-content h1 {
+        font-size: 1.8rem;
+    }
+    
+    /* Real Stories */
+    .real-stories {
+        padding: 20px;
+    }
+    
+    .story {
+        padding: 15px;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .page-content h1 {
+        font-size: 1.5rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .hero {
+        padding: 60px 0;
+    }
+    
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+    
+    .features h2, 
+    .stats-preview h2,
+    .page-content h2 {
+        font-size: 1.5rem;
+    }
+    
+    .dropdown-menu {
+        position: static;
+        background: #34495e;
+        width: 100%;
+        margin-top: 10px;
+    }
+    
+    .dropdown:hover .dropdown-menu {
+        display: none;
+    }
+    
+    .dropdown.active .dropdown-menu {
+        display: block;
+    }
+    
+    /* Cards */
+    .stat-card,
+    .feature-card,
+    .problem-card {
+        padding: 20px;
+    }
+    
+    /* Tables - Horizontal Scroll */
+    .roads-table-container,
+    .stats-table-container {
+        overflow-x: auto;
+    }
+    
+    .roads-table,
+    .stats-table {
+        min-width: 500px;
+    }
+    
+    /* Progress Bar */
+    .progress-bar span {
+        font-size: 0.7rem;
+    }
+    
+    /* Auth Box */
+    .auth-box {
+        margin: 10px;
+        padding: 20px;
+    }
+    
+    .auth-box h1 {
+        font-size: 1.5rem;
+    }
+    
+    /* Footer */
+    .footer {
+        margin-top: 40px;
+    }
+    
+    .footer-section h3 {
+        font-size: 1.1rem;
+    }
+    
+    /* Back to Top */
+    #backToTop {
+        bottom: 10px;
+        right: 10px;
+        padding: 8px 12px;
+        font-size: 1rem;
+    }
+    
+    /* CTA */
+    .cta {
+        padding: 40px 0;
+    }
+    
+    .cta h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Landscape Mode */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero {
+        padding: 40px 0;
+    }
+    
+    .nav-menu {
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+}
+
+/* Large Screens */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+    
+    .stats-grid,
+    .features-grid {
+        gap: 40px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .footer,
+    .cta,
+    #backToTop,
+    .nav-toggle {
+        display: none;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    a {
+        text-decoration: none;
+        color: black;
+    }
+}
